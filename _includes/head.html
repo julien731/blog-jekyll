@@ -37,9 +37,9 @@
       <meta content="{{ site.url }}/about/" property="article:author">
     {% endif %}
     {% if page.image %}
-      <meta content="{{ site.url }}/assets/img/{{ page.image }}" property="og:image">
+      <meta content="{{ site.url }}/assets/images/{{ page.image }}" property="og:image">
     {% else %}
-      <meta content="{{ '/assets/img/touring.jpg' | prepend: site.url }}" property="og:image">
+      <meta content="{{ '/assets/images/site/default-social-card-notebook.jpg' | prepend: site.url }}" property="og:image">
     {% endif %}
 
     <!-- Twitter Cards -->
@@ -60,9 +60,9 @@
       <meta name="twitter:description" content="{{ site.description }}">
     {% endif %}
     {% if page.image %}
-      <meta name="twitter:image:src" content="{{ site.url }}/assets/img/{{ page.image }}">
+      <meta name="twitter:image" content="{{ site.url }}/assets/images/{{ page.image }}">
     {% else %}
-      <meta name="twitter:image:src" content="{{ '/assets/images/site/default-social-card-notebook.jpg' | prepend: site.url }}">
+      <meta name="twitter:image" content="{{ '/assets/images/site/default-social-card-notebook.jpg' | prepend: site.url }}">
     {% endif %}
 
 
@@ -76,12 +76,10 @@
     <!-- Come and get me RSS readers -->
     <link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="{{ "/feed.xml" | prepend: site.baseurl | prepend: site.url }}" />
     
-    <!-- Stylesheet -->
+    <!-- Fonts and stylesheet -->
+    <link rel="preload" href="{{ "/assets/fonts/pt-serif-latin-400-normal.woff2" | prepend: site.baseurl }}" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="{{ "/assets/css/style.css" | prepend: site.baseurl }}">
     <link rel="canonical" href="{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url }}">
-
-    <!-- reCAPTCHA -->
-    <script src='https://www.google.com/recaptcha/api.js'></script>
 
     {% if site.google_analytics %} {% include google_analytics.html %} {% endif %}
 </head>

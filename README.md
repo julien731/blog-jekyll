@@ -9,7 +9,7 @@ This blog is based on the [Long Haul](https://github.com/brianmaierjr/long-haul)
 - Responsive Nav Menu
 - XML Feed for RSS Readers
 - Contact Form via Formspree
-- Comments via Staticman
+- Read-only archive of past comments (stored in `_data/comments`)
 - 5 Post Loop with excerpt on Home Page
 - Previous / Next Post Navigation
 - Estimated Reading Time for posts
@@ -17,10 +17,10 @@ This blog is based on the [Long Haul](https://github.com/brianmaierjr/long-haul)
 
 ## Setup
 
-1. [Install Jekyll](http://jekyllrb.com)
+1. [Install Jekyll](https://jekyllrb.com)
 2. Fork the [repo](https://github.com/julien731/blog-jekyll)
 3. Clone it
-4. [Install Bundler](http://bundler.io/)
+4. [Install Bundler](https://bundler.io/)
 5. Run `bundle install`
 6. Run `npm install`
 7. Run `npm run dev` to start the development server with live reload

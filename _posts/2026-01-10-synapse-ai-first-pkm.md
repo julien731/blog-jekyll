@@ -21,7 +21,7 @@ However, with great flexibility comes great potential for mess and for forgettin
 
 This post introduces **Synapse**, the framework I'm developing for this experiment. I'm sharing it publicly because I think others might find it useful, but I want to be upfront: I don't know if this will work as well as I hope. It's an experiment.
 
-![Synapse PKM for Obsidian](/assets/images/2026-01-10-synapse-ai-first-pkm/obsidian-synapse.webp)
+![Synapse PKM for Obsidian](/assets/images/2026-01-10-synapse-ai-first-pkm/obsidian-synapse.webp){: width="1000" height="748" loading="lazy" decoding="async"}
 
 ## An Investment With Low Return
 
@@ -35,7 +35,7 @@ I know that Notion has an MCP that can, to an extent, be used for what I’m des
 
 I started researching Obsidian best practices to set up my vault and got to work. As I set up my workspace, however, one thing hit me: **most of the best practices out there are optimized for humans. My goal was to have an AI-first PKM.**
 
-![Notion migration, all done with Claude](/assets/images/2026-01-10-synapse-ai-first-pkm/notion-migration-obsidian-synapse.webp)
+![Notion migration, all done with Claude](/assets/images/2026-01-10-synapse-ai-first-pkm/notion-migration-obsidian-synapse.webp){: width="1000" height="741" loading="lazy" decoding="async"}
 
 _(The migration from Notion was entirely done with Claude, and Synapse includes a command for migrating resources from Notion.)_
 
