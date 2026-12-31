@@ -1,7 +1,7 @@
 <article id="comment{% unless include.r %}{{ index | prepend: '-' }}{% else %}{{ include.index | prepend: '-' }}{% endunless %}" class="js-comment comment {% if include.name == site.author.name %}admin{% endif %} {% unless include.replying_to == 0 %}child{% endunless %}">
 
 	<div class="comment-author">
-		<img src="https://www.gravatar.com/avatar/{{ include.email }}?d=mm&s=50" alt="{{ include.name | strip_html }}" class="comment-author-avatar">
+		<img src="https://www.gravatar.com/avatar/{{ include.email }}?d=mm&s=50" alt="{{ include.name | strip_html }}" class="comment-author-avatar" width="50" height="50" loading="lazy" decoding="async">
 		<div class="comment-author-name">
 			{% unless include.url == blank %}
 				<a rel="external nofollow" href="{{ include.url }}" target="_blank">{{ include.name | strip_html }}</a>
@@ -21,12 +21,6 @@
 	<div class="comment-content">
 		{{ include.message | markdownify }}
 	</div>
-
-	{% unless include.replying_to != 0 or page.comments_locked == true %}
-		<div class="comment-reply">
-			<a rel="nofollow" href="#comment-{{ include.index }}" onclick="return addComment.moveForm('comment-{{ include.index }}', '{{ include.index }}', 'respond', '{{ page.slug }}')">Reply to this comment</a>
-		</div>
-	{% endunless %}
 
 	{% include structured_data_comment.html %}
 </article>

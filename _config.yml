@@ -9,10 +9,6 @@ permalink:         :title/
 
 repository:        julien731/blog-jekyll
 
-# Staticman comments (full configuration in staticman.yml)
-staticman:
-  branch:          "master"
-
 collections:
   work:
     output:        true
@@ -55,12 +51,10 @@ exclude:
   - node_modules/
   - resources/
   - vendor/
-  - Dockerfile
   - Gemfile
   - Gemfile.lock
   - LICENSE
   - package.json
   - package-lock.json
   - README.md
-  - docker-compose.dev.yml
-  - gulpfile.js
+  - netlify.toml

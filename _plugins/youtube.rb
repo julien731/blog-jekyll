@@ -20,7 +20,7 @@ class YouTube < Liquid::Tag
   end
 
   def render(context)
-    "<iframe width=\"#{@width}\" height=\"#{@height}\" src=\"http://www.youtube.com/embed/#{@id}\" frameborder=\"0\" allow=\"autoplay; encrypted-media\" align=\"middle\" style=\"display: block; margin: 30px auto 30px auto;\" allowfullscreen></iframe>"
+    "<iframe width=\"#{@width}\" height=\"#{@height}\" src=\"https://www.youtube.com/embed/#{@id}\" frameborder=\"0\" allow=\"autoplay; encrypted-media\" align=\"middle\" style=\"display: block; margin: 30px auto 30px auto;\" loading=\"lazy\" allowfullscreen></iframe>"
   end
 
   Liquid::Template.register_tag "youtube", self

@@ -1,9 +1,7 @@
+{% if site.data.comments[page.slug] %}
 <div class="entry-comments">
 
-	{% if site.repository and site.staticman.branch %}
-	{% if site.data.comments[page.slug] %}
-
-	<!-- Start static comments -->
+	<!-- Static comments (read-only archive) -->
 	<div id="comments" class="js-comments">
 
 		<header class="section-title">
@@ -30,11 +28,7 @@
 		{% endfor %}
 
 	</div>
-	<!-- End static comments -->
 
-	{% endif %}
-
-	{% include comment-form.html %}
-
-	{% endif %}
+	<p><em>Comments are closed. If you have a question concerning the content of this page, please feel free to <a href="/contact/">contact me</a>.</em></p>
 </div>
+{% endif %}

@@ -42,6 +42,10 @@ img, video, audio, iframe, object {
   max-width: 100%;
 }
 
+img {
+  height: auto;
+}
+
 // Layout
 .container, .entry-comments {
   max-width: 610px;
@@ -92,20 +96,8 @@ img, video, audio, iframe, object {
 
   }
 
-  .comment-reply {
-    width: 75%;
-    margin: -2em auto auto auto;
-    font-size: .7em;
-    color: $silver;
-  }
-
   .comment-content {
     clear: both;
-  }
-
-  form {
-    width: 75%;
-    margin: auto;
   }
 }
 
@@ -267,7 +259,7 @@ HEADER STYLING
 
 .header {
   background-color: $background-color;
-  background-image: url('../images/notebook.jpg');
+  background-image: url('../images/site/header-notebook.webp');
   background-size: cover;
   background-position: center center;
   color: white;

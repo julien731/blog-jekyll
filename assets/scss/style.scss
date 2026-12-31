@@ -1,6 +1,9 @@
 // Site configuration (must be first)
 @use "config" as *;
 
+// Self-hosted fonts
+@use "fonts";
+
 // Reset using Normalize
 @use "normalize";
 
@@ -20,6 +23,3 @@
 @use "breakpoints/800up" as tablet;
 @use "breakpoints/1200up" as desktop;
 
-// Import fonts from Google (CSS @import for external URLs is still valid)
-@import url(https://fonts.googleapis.com/css?family=Open+Sans:300,400,800);
-@import url(https://fonts.googleapis.com/css?family=PT+Serif:400,700,400italic,700italic);
