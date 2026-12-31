@@ -1,3 +1,9 @@
+[build]
+  # Run Jekyll through Bundler: the bare `jekyll` binary is not on PATH
+  # in Netlify's current build image.
+  command = "bundle exec jekyll build"
+  publish = "_site"
+
 [build.environment]
   # Node.js 22 LTS (20.x reached end-of-life in April 2026)
   NODE_VERSION = "22"
